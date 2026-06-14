@@ -1,0 +1,103 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@11.13.0
+2 info using node@v24.16.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/.npmrc
+5 silly config load:file:/Users/andres/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/.npm-cache/_logs/2026-06-14T03_18_46_693Z-
+10 verbose logfile /Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/.npm-cache/_logs/2026-06-14T03_18_46_693Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly reify mark retired [
+14 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/@esbuild/darwin-x64'
+14 silly reify ]
+15 silly reify mark retired [
+15 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/@rollup/rollup-darwin-x64'
+15 silly reify ]
+16 silly reify mark retired [
+16 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/@types/estree'
+16 silly reify ]
+17 silly reify mark retired [
+17 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/@vitejs/plugin-basic-ssl'
+17 silly reify ]
+18 silly reify mark retired [
+18 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/esbuild',
+18 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.bin/esbuild'
+18 silly reify ]
+19 silly reify mark retired [
+19 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/fdir'
+19 silly reify ]
+20 silly reify mark retired [
+20 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/nanoid',
+20 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.bin/nanoid'
+20 silly reify ]
+21 silly reify mark retired [
+21 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/picocolors'
+21 silly reify ]
+22 silly reify mark retired [
+22 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/picomatch'
+22 silly reify ]
+23 silly reify mark retired [
+23 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/postcss'
+23 silly reify ]
+24 silly reify mark retired [
+24 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/rollup',
+24 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.bin/rollup'
+24 silly reify ]
+25 silly reify mark retired [
+25 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/source-map-js'
+25 silly reify ]
+26 silly reify mark retired [
+26 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/tinyglobby'
+26 silly reify ]
+27 silly reify mark retired [
+27 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/vite',
+27 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.bin/vite'
+27 silly reify ]
+28 silly reify moves {
+28 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/@esbuild/darwin-x64': '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/@esbuild/.darwin-x64-jCTUCTVc',
+28 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/@rollup/rollup-darwin-x64': '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/@rollup/.rollup-darwin-x64-QMsxNQfy',
+28 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/@types/estree': '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/@types/.estree-xFYVvjVU',
+28 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/@vitejs/plugin-basic-ssl': '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/@vitejs/.plugin-basic-ssl-xUsR6tlB',
+28 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/esbuild': '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.esbuild-UvAqSfWd',
+28 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.bin/esbuild': '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.bin/.esbuild-GHq6WyIz',
+28 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/fdir': '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.fdir-PxK51dRe',
+28 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/nanoid': '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.nanoid-TOhwHAXb',
+28 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.bin/nanoid': '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.bin/.nanoid-GLWRMklH',
+28 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/picocolors': '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.picocolors-XYKopUIh',
+28 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/picomatch': '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.picomatch-tzValapy',
+28 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/postcss': '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.postcss-TbRFRXNL',
+28 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/rollup': '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.rollup-arqdEqig',
+28 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.bin/rollup': '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.bin/.rollup-vaPSPoQc',
+28 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/source-map-js': '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.source-map-js-aHUrJnRp',
+28 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/tinyglobby': '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.tinyglobby-Ppyjwxb3',
+28 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/vite': '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.vite-MpV3nIiA',
+28 silly reify   '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.bin/vite': '/Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe/node_modules/.bin/.vite-AHtLS7C3'
+28 silly reify }
+29 silly audit bulk request { 'reveal.js': [ '5.2.1' ] }
+30 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 586ms
+31 silly audit report {}
+32 silly REMOVE node_modules/vite
+33 silly REMOVE node_modules/tinyglobby
+34 silly REMOVE node_modules/source-map-js
+35 silly REMOVE node_modules/rollup
+36 silly REMOVE node_modules/postcss
+37 silly REMOVE node_modules/picomatch
+38 silly REMOVE node_modules/picocolors
+39 silly REMOVE node_modules/nanoid
+40 silly REMOVE node_modules/fdir
+41 silly REMOVE node_modules/esbuild
+42 silly REMOVE node_modules/@vitejs/plugin-basic-ssl
+43 silly REMOVE node_modules/@types/estree
+44 silly REMOVE node_modules/@rollup/rollup-darwin-x64
+45 silly REMOVE node_modules/@esbuild/darwin-x64
+46 verbose cwd /Users/andres/Documents/Codex/2026-06-13/alex-te-comento-estoy-en-la/outputs/presentacion-kolbe
+47 verbose os Darwin 23.6.0
+48 verbose node v24.16.0
+49 verbose npm  v11.13.0
+50 verbose exit 0
+51 info ok

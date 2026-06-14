@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sesgo de anclaje y framing | Anteproyecto</title>
+    <meta
+      name="description"
+      content="Presentacion Reveal.js para anteproyecto sobre sesgo de anclaje y framing en jovenes de bachillerato."
+    />
+    <link rel="stylesheet" href="./node_modules/reveal.js/dist/reveal.css" />
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <div id="timer" aria-hidden="true">
+      <span class="timer-label">03:00</span>
+      <span class="timer-bar"><span></span></span>
+    </div>
+
+    <div class="reveal">
+      <div class="slides">
+        <section
+          class="slide hook-slide"
+          data-transition="fade"
+          data-auto-animate
+          data-timing="0:00 - 0:15"
+        >
+          <div class="clock">0:00 - 0:15</div>
+          <div class="split-stage">
+            <article class="product-card positive" data-id="pack-positive">
+              <div class="shelf-label">Opción A</div>
+              <img src="/assets/cookies-positive.png" alt="Paquete de galletas 90% libre de grasa" />
+              <h2>90% libre de grasa</h2>
+              <p>La opción que suena más segura.</p>
+            </article>
+
+            <div class="question-mark" data-id="question">?</div>
+
+            <article class="product-card negative" data-id="pack-negative">
+              <div class="shelf-label">Opción B</div>
+              <img src="/assets/cookies-negative.png" alt="Paquete de galletas con 10% de grasa" />
+              <h2>10% de grasa</h2>
+              <p>La misma información, con otro encuadre.</p>
+            </article>
+          </div>
+          <div class="prompt">¿Cuál comprarían?</div>
+          <aside class="notes">
+            Mostrar ambas opciones y preguntar: "¿Cuál comprarían?". Hacer pausa de tres segundos.
+          </aside>
+        </section>
+
+        <section
+          class="slide reveal-slide"
+          data-transition="convex"
+          data-auto-animate
+          data-timing="0:15 - 0:35"
+        >
+          <div class="clock">0:15 - 0:35</div>
+          <div class="reveal-grid">
+            <div class="same-product">
+              <div class="mini-pack positive"></div>
+              <div class="equals">=</div>
+              <div class="mini-pack negative"></div>
+            </div>
+            <div class="big-claim">
+              <span class="eyebrow">Revelación</span>
+              <h1>Son idénticas.</h1>
+              <p>El cambio no está en la galleta. Está en la forma en que recibimos la información.</p>
+            </div>
+          </div>
+
+          <div class="kahneman-stats">
+            <div class="stat-card good" data-id="tk-positive">
+              <strong>72%</strong>
+              <span>eligió la opción presentada de forma positiva</span>
+            </div>
+            <div class="stat-card bad" data-id="tk-negative">
+              <strong>22%</strong>
+              <span>eligió la misma opción presentada de forma negativa</span>
+            </div>
+          </div>
+          <footer>Tversky y Kahneman, 1981. Esto es framing.</footer>
+          <aside class="notes">
+            Decir: "Las dos opciones son exactamente iguales. La diferencia es el encuadre. Tversky y Kahneman mostraron que un cambio de presentación puede cambiar la decisión."
+          </aside>
+        </section>
+
+        <section
+          class="slide global-slide"
+          data-transition="slide"
+          data-auto-animate
+          data-timing="0:35 - 1:00"
+        >
+          <div class="clock">0:35 - 1:00</div>
+          <div class="map-stage">
+            <img src="/assets/global-network.png" alt="Mapa abstracto de conexiones globales" />
+            <div class="source-panel uq">
+              <span>Queensland</span>
+              <strong>53 estudios</strong>
+              <em>10.941 participantes</em>
+              <p>Los sesgos pueden reducirse con enseñanza práctica y retroalimentación.</p>
+            </div>
+            <div class="source-panel oxford">
+              <span>Reuters / Oxford</span>
+              <strong>58%</strong>
+              <em>no distingue con seguridad verdad y mentira online</em>
+              <p>La desinformación amplifica decisiones tomadas por atajos mentales.</p>
+            </div>
+          </div>
+          <aside class="notes">
+            Conectar con escala global: "No es un detalle de supermercado. Es un problema actual en educación, redes y consumo de información."
+          </aside>
+        </section>
+
+        <section
+          class="slide region-slide"
+          data-transition="zoom"
+          data-auto-animate
+          data-timing="1:00 - 1:30"
+        >
+          <div class="clock">1:00 - 1:30</div>
+          <div class="region-layout">
+            <div class="region-copy">
+              <span class="eyebrow">De Latinoamérica a Colombia</span>
+              <h1>El sesgo también aparece en estudiantes.</h1>
+              <p>
+                Chile muestra búsqueda de información que confirma ideas previas. Colombia muestra
+                indecisión en bachillerato al tomar decisiones.
+              </p>
+            </div>
+            <div class="region-metrics">
+              <article>
+                <span>Chile</span>
+                <strong>94%</strong>
+                <p>tendió a confirmar hipótesis previas.</p>
+              </article>
+              <article>
+                <span>Colombia</span>
+                <strong>72%</strong>
+                <p>nivel indeciso en patrones de decisión.</p>
+              </article>
+            </div>
+          </div>
+          <div class="kolbe-bridge">Y todo esto ocurre también aquí, en el Kolbe.</div>
+          <aside class="notes">
+            Cerrar esta parte diciendo literalmente: "Y todo esto ocurre también aquí, en el Kolbe."
+          </aside>
+        </section>
+
+        <section
+          class="slide research-slide"
+          data-transition="concave"
+          data-auto-animate
+          data-timing="1:30 - 2:20"
+        >
+          <div class="clock">1:30 - 2:20</div>
+          <div class="research-layout">
+            <div class="problem-card">
+              <span class="eyebrow">Pregunta problema</span>
+              <h1>
+                ¿De qué manera el sesgo de anclaje hace a los jóvenes de bachillerato del Colegio
+                Bilingüe Maximiliano Kolbe susceptibles al framing en sus decisiones relacionales?
+              </h1>
+            </div>
+            <div class="objective-card">
+              <span class="eyebrow">Objetivo general</span>
+              <p>
+                Analizar cómo el sesgo de anclaje determina la susceptibilidad frente al framing
+                mediante un experimento de tres etapas.
+              </p>
+              <div class="steps">
+                <div data-id="step-1"><strong>1</strong><span>Exponer</span></div>
+                <div data-id="step-2"><strong>2</strong><span>Medir susceptibilidad</span></div>
+                <div data-id="step-3"><strong>3</strong><span>Re-exponer tras concientización</span></div>
+              </div>
+            </div>
+          </div>
+          <aside class="notes">
+            Leer o memorizar la pregunta. Después resumir el objetivo en tres acciones: exponer, medir y volver a exponer después de explicar el sesgo.
+          </aside>
+        </section>
+
+        <section
+          class="slide close-slide"
+          data-transition="fade"
+          data-auto-animate
+          data-timing="2:20 - 3:00"
+        >
+          <div class="clock">2:20 - 3:00</div>
+          <div class="method-grid">
+            <article>
+              <span>Tipo</span>
+              <strong>Cuasi-experimental</strong>
+              <p>Se intervienen las condiciones de presentación de la información.</p>
+            </article>
+            <article>
+              <span>Alcance</span>
+              <strong>Correlacional</strong>
+              <p>Se observa la relación entre anclaje, framing y decisión relacional.</p>
+            </article>
+            <article>
+              <span>Enfoque</span>
+              <strong>Mixto</strong>
+              <p>Números para medir patrones; respuestas abiertas para entender razones.</p>
+            </article>
+          </div>
+          <div class="closing-line">
+            No se trata solo de qué decidimos. Se trata de quién enmarca la información antes de que
+            decidamos.
+          </div>
+          <aside class="notes">
+            Cierre: "Si una frase cambia una compra, también puede cambiar una decisión relacional. Mi investigación busca medir esa susceptibilidad en el contexto del Kolbe."
+          </aside>
+        </section>
+      </div>
+    </div>
+
+    <script src="./node_modules/reveal.js/dist/reveal.js"></script>
+    <script src="./node_modules/reveal.js/plugin/notes/notes.js"></script>
+    <script src="./src/main.js"></script>
+  </body>
+</html>
